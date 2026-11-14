@@ -6,6 +6,7 @@ import { ModuleHeader } from "@/components/modules/ModuleHeader";
 import { StepList } from "@/components/modules/StepList";
 import { ToolBadge } from "@/components/modules/ToolBadge";
 import { DeliverableCard } from "@/components/modules/DeliverableCard";
+import { MemoryDetectionLab } from "@/components/lab/MemoryDetectionLab";
 
 export const metadata = {
   title: "Memory Forensics on a Compromised Machine — DFIR Lab",
@@ -41,6 +42,27 @@ export default function MemoryForensicsPage() {
           Methodology
         </h2>
         <StepList steps={memoryModule.steps} />
+      </section>
+
+      <section className="mt-16 space-y-6" aria-labelledby="lab">
+        <div className="space-y-3">
+          <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-accent">
+            Interactive — case-014 / memory.dmp
+          </p>
+          <h2
+            id="lab"
+            className="text-2xl font-semibold tracking-tight text-foreground"
+          >
+            Detection Lab
+          </h2>
+          <p className="max-w-3xl text-sm leading-relaxed text-muted-fg">
+            A synthetic RAM dump from a compromised WKSTN — verify the hash, inspect
+            the PsList/PsScan views, netscan and malfind, flag what you would pull
+            into the report, then run the detection rules and see how your triage
+            scores against ground truth. Everything runs in your browser.
+          </p>
+        </div>
+        <MemoryDetectionLab />
       </section>
 
       <section className="mt-16">

@@ -7,7 +7,7 @@ Interactive, methodology-first **Digital Forensics & Incident Response** labs �
 | # | Module | Route |
 |---|--------|-------|
 | 01 | Timeline Reconstruction — super-timeline from disk & log artifacts | `/modules/timeline` |
-| 02 | Memory Forensics — processes, injection & C2 connections in a RAM dump | `/modules/memory` |
+| 02 | Memory Forensics — processes, injection & C2 connections in a RAM dump · interactive Detection Lab (case-014) | `/modules/memory` |
 
 ## Stack
 
