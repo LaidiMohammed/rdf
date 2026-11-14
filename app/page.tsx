@@ -106,14 +106,14 @@ export default function Home() {
                 </p>
                 <p className="text-foreground/70">
                   PID 512&nbsp;&nbsp;lsass.exe<br />
-                  PID 2234&nbsp;svchost.exe <span className="text-[#FEBC2E]">← spawned by explorer.exe</span>
+                  PID 2234&nbsp;svchost.exe <span className="text-[#FEBC2E]">← explorer.exe</span>
                 </p>
                 <p className="text-muted-fg">
                   <span className="text-accent">$</span> vol -f memory.dmp windows.malfind.Malfind
                 </p>
                 <p className="text-foreground/70">
                   0x0000019e`0a340000&nbsp;&nbsp;<span className="text-[#FF5F57]">PAGE_EXECUTE_READWRITE</span><br />
-                  injected PE header — 4 sections, dumped to ./dumps/
+                  injected PE header — dumped to ./dumps/
                 </p>
                 <p className="text-muted-fg">
                   <span className="text-accent">$</span>{" "}
